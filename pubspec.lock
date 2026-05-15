@@ -135,11 +135,11 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "v0.1.0"
-      resolved-ref: "6256b81fd858e15542b2d1841c96c524bd7117ce"
+      ref: "v0.1.1"
+      resolved-ref: b7c67512a1d890389760efc135be6cd964510714
       url: "https://github.com/str122-xyz/Library-Package.git"
     source: git
-    version: "0.1.0"
+    version: "0.1.1"
   path:
     dependency: transitive
     description:
