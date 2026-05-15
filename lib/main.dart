@@ -29,7 +29,7 @@ class MyHomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Demo my_button_tombol_lib'),
+        title: const Text('Demo my button tombol'),
         backgroundColor: Colors.blue,
         foregroundColor: Colors.white,
       ),
@@ -39,7 +39,7 @@ class MyHomePage extends StatelessWidget {
           children: [
             // CustomText dari library
             const CustomText(
-              text: 'Halo dari Library!',
+              text: 'Hello World from dari Library!',
               fontSize: 24,
               color: Colors.black87,
               fontWeight: FontWeight.bold,
@@ -90,7 +90,7 @@ class MyHomePage extends StatelessWidget {
             const CustomCard(
               title: 'Flutter Package',
               content: 'Library internal tanpa pub.dev',
-              icon: Icons.inventory_2,
+              icon: Icons.inventory_2_outlined,
             ),
             const SizedBox(height: 8),
 
@@ -105,7 +105,7 @@ class MyHomePage extends StatelessWidget {
             const CustomCard(
               title: 'Reusable Widgets',
               content: 'CustomButton, CustomText, CustomCard',
-              icon: Icons.widgets,
+              icon: Icons.widgets_outlined,
               cardColor: Color(0xFFE3F2FD),
             ),
           ],
