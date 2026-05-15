@@ -77,6 +77,37 @@ class MyHomePage extends StatelessWidget {
                 );
               },
             ),
+
+            const SizedBox(height: 32),
+
+            const CustomText(
+              text: 'Daftar Fitur:',
+              fontSize: 18,
+              fontWeight: FontWeight.bold,
+            ),
+            const SizedBox(height: 12),
+
+            const CustomCard(
+              title: 'Flutter Package',
+              content: 'Library internal tanpa pub.dev',
+              icon: Icons.inventory_2,
+            ),
+            const SizedBox(height: 8),
+
+            const CustomCard(
+              title: 'Git Versioning',
+              content: 'Distribusi via GitHub dengan semantic version',
+              icon: Icons.tag,
+              cardColor: Color(0xFFE8F5E9),
+            ),
+            const SizedBox(height: 8),
+
+            const CustomCard(
+              title: 'Reusable Widgets',
+              content: 'CustomButton, CustomText, CustomCard',
+              icon: Icons.widgets,
+              cardColor: Color(0xFFE3F2FD),
+            ),
           ],
         ),
       ),
