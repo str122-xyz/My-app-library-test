@@ -21,3 +21,65 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+
+class MyHomePage extends StatelessWidget {
+  const MyHomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Demo my_button_tombol_lib'),
+        backgroundColor: Colors.blue,
+        foregroundColor: Colors.white,
+      ),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            // CustomText dari library
+            const CustomText(
+              text: 'Halo dari Library!',
+              fontSize: 24,
+              color: Colors.black87,
+              fontWeight: FontWeight.bold,
+            ),
+            const SizedBox(height: 32),
+
+            CustomButton(
+              label: 'Tombol Default',
+              onPressed: () {
+                ScaffoldMessenger.of(context).showSnackBar(
+                  const SnackBar(content: Text('Tombol Default ditekan!')),
+                );
+              },
+            ),
+            const SizedBox(height: 16),
+
+            CustomButton(
+              label: 'Tombol Hijau',
+              color: Colors.green,
+              onPressed: () {
+                ScaffoldMessenger.of(context).showSnackBar(
+                  const SnackBar(content: Text('Tombol Hijau ditekan!')),
+                );
+              },
+            ),
+            const SizedBox(height: 16),
+
+            CustomButton(
+              label: 'Tombol Merah',
+              color: Colors.red,
+              borderRadius: const BorderRadius.all(Radius.circular(24)),
+              onPressed: () {
+                ScaffoldMessenger.of(context).showSnackBar(
+                  const SnackBar(content: Text('Tombol Merah ditekan!')),
+                );
+              },
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
